@@ -1,7 +1,7 @@
 {% set name = "cmd2" %}
-{% set version = "4.4.3" %}
+{% set version = "4.4.5" %}
 {% set bundle = "tar.gz" %}
-{% set hash = "6153a28f9b019f31c8fc784b18489edade5852609c913cf5fa36d179bd581a63" %}
+{% set hash = "b521aaf09b3c46c7eabfb4208369aa27f5d8c8cf819b0b830427b78f53ac7d0e" %}
 {% set python_min = "3.11" %}
 
 package:
